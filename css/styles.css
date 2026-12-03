@@ -1,5 +1,7 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Kings&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
 :root {
     --vermelho: #B62213;
     --azul-escuro: #161515;
@@ -51,6 +53,7 @@ h3 {
 }
 
 h2 {
+    text-align: center;
     font-size: clamp(2rem, 6vw, 3.5rem);
 }
 
@@ -58,13 +61,14 @@ h3 {
     font-size: 1.6rem;
 }
 
-/*
+/* 
    TELA INICIAL
- */
+*/
 
 .inicio {
     display: flex;
     align-items: center;
+    justify-content: center;
     min-height: 55vh;
     padding: 50px 7%;
     overflow: hidden;
@@ -78,15 +82,16 @@ h3 {
     position: relative;
     z-index: 1;
     max-width: 900px;
+    width: 100%;
     margin: 0;
     font-size: clamp(3.5rem, 12vw, 8rem);
     letter-spacing: 2px;
+    text-align: center;
 }
-
 
 /* 
    SEÇÃO DA CAMPANHA
- */
+*/
 
 .campanha {
     position: relative;
@@ -119,7 +124,7 @@ h3 {
 
 /* 
    RODAPÉ
- */
+*/
 
 footer {
     padding: 25px 7%;
@@ -167,6 +172,3 @@ a:focus-visible {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
-
-
-
