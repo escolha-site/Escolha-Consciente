@@ -1,9 +1,19 @@
+
+:root {
+    --vermelho: #B62213;
+    --preto: #161515;
+    --fundo: #231011;
+    --branco: #FFFFFF;
+    --branco-quente: #F2EEE6;
+    --verde: rgb(0, 170, 0);
+}
+
 /* SEÇÃO INTERATIVA */
 
 .interacao {
     padding: 60px 7%;
     color: var(--branco);
-    background-color: var(--azul-escuro);
+    background-color: var(--fundo);
     border-top: 10px solid var(--vermelho);
 }
 
@@ -31,7 +41,7 @@
     padding: 0;
     overflow: hidden;
     color: var(--branco);
-    background-color: var(--azul-escuro);
+    background-color: var(--preto);
     border: 2px solid var(--vermelho);
     cursor: pointer;
 }
@@ -66,31 +76,25 @@
     }
 }
 
-
 /* TELA DE INFORMAÇÕES - EFEITO WASTED */
 
 #informacoes {
     position: fixed;
     inset: 0;
     z-index: 9999;
-
     width: 100%;
     height: 100%;
     box-sizing: border-box;
-
     padding: 70px 8% 50px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     overflow-y: auto;
-
     background-color: #000;
     color: var(--branco);
 }
 
-/* Mantém a tela escondida até selecionar um alimento */
+/* MANTÉM A TELA ESCONDIDA ATÉ SELECIONAR UM ALIMENTO */
 
 #informacoes[hidden] {
     display: none;
@@ -127,12 +131,11 @@
     max-width: 850px;
     margin: auto;
     padding: 20px 0;
-
     color: var(--branco);
     opacity: 0;
 }
 
-/* O texto aparece depois do flash */
+/* O TEXTO APARECE DEPOIS DO FLASH */
 
 #informacoes.abrindo .texto-alimento:not([hidden]) {
     animation: aparecerTexto 0.7s ease forwards;
@@ -151,7 +154,7 @@
     }
 }
 
-/* TÍTULOS EM VERMELHO */
+/* TÍTULOS DAS INFORMAÇÕES */
 
 .texto-alimento h2 {
     color: var(--vermelho);
@@ -167,9 +170,10 @@
     text-transform: uppercase;
 }
 
+/* TÍTULOS DAS ALTERNATIVAS: MANTIDOS EM VERDE */
+
 .conteudo-alternativas h2 {
-    
-    color: rgb(0, 170, 0);
+    color: var(--verde);
     font-size: clamp(2rem, 6vw, 4rem);
     font-weight: 900;
     text-transform: uppercase;
@@ -177,7 +181,7 @@
 }
 
 .conteudo-alternativas h3 {
-    color: rgb(0, 170, 0);
+    color: var(--verde);
     margin-top: 35px;
     text-transform: uppercase;
 }
@@ -193,8 +197,17 @@
     padding-left: 20px;
 }
 
+/* LINKS DAS FONTES CONTINUAM VERMELHOS */
+
 .texto-alimento a {
     color: var(--vermelho);
+    text-decoration: underline;
+}
+
+/* SOMENTE OS LINKS DAS ALTERNATIVAS FICAM VERDES */
+
+.conteudo-alternativas a {
+    color: var(--verde);
     text-decoration: underline;
 }
 
@@ -204,13 +217,10 @@
     position: absolute;
     top: 25px;
     right: 7%;
-
     padding: 10px 16px;
-
     color: var(--vermelho);
     background: transparent;
     border: 2px solid var(--vermelho);
-
     font-weight: bold;
     cursor: pointer;
     text-transform: uppercase;
@@ -250,10 +260,10 @@ body.modal-aberto {
     }
 }
 
+/* BOTÃO DE ALTERNATIVAS */
 
-/* BOTAO */
-.btn-alternativas{ 
-    background-color:  rgb(0, 170, 0);
+.btn-alternativas {
+    background-color: var(--verde);
     color: var(--branco);
     border: 2px solid rgb(0, 88, 0);
     padding: 12px 25px;
@@ -265,15 +275,23 @@ body.modal-aberto {
     transition: 0.2s;
 }
 
-.btn-voltar-alimento{
-    color: var(--vermelho);
-     padding: 10px 16px;
+/* BOTÃO VOLTAR */
 
-    color: var(--vermelho);
-    background: transparent;
-    border: 2px solid var(--vermelho);
-
-    font-weight: bold;
+.btn-voltar-alimento {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 25px;
+    color: var(--branco);
+    background-color: var(--verde);
+    border: 2px solid rgb(0, 88, 0);
+    font-family: oswald;
+    font-size: 1rem;
+    font-weight: 700;
     cursor: pointer;
     text-transform: uppercase;
+    transition: 0.2s;
+}
+
+.btn-voltar-alimento:hover {
+    background-color: rgb(0, 130, 0);
 }

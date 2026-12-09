@@ -4,9 +4,11 @@
 
 :root {
     --vermelho: #B62213;
-    --azul-escuro: #161515;
+    --preto: #161515;
+    --fundo: #231011;
     --branco: #FFFFFF;
     --branco-quente: #F2EEE6;
+    --verde: rgb(0, 170, 0);
 }
 
 /* CONFIGURAÇÃO GERAL */
@@ -22,10 +24,9 @@ html {
 body {
     font-family: oswald;
     margin: 0;
-    background-color: #241012;
+    background-color: var(--fundo);
     line-height: 1.5;
 }
-
 
 img {
     display: block;
@@ -36,16 +37,6 @@ button,
 a {
     font: inherit;
 }
-
-
-h1{
-    /* background-image: url("../img/borda\ tcc\ \(1\).jpg");
-    background-position: center;
-    background-repeat: no-repeat;
-    margin: 30px;
-    text-align: center; */
-}
-
 
 h1,
 h2,
@@ -71,50 +62,51 @@ h3 {
     font-size: 1.6rem;
 }
 
-/* 
-   TELA INICIAL
-*/
+/* TELA INICIAL */
 
 .inicio {
-    
+     background-image: url("../img/borda tcc.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
     display: flex;
     align-items: center;
     justify-content: center;
     min-height: 55vh;
     padding: 50px 7%;
     overflow: hidden;
-    color: var(--branco);
+    color: var(--preto);
     background-color: var(--vermelho);
-    border-bottom: #241012;
+    border-bottom: 10px solid var(--fundo);
 }
 
 .inicio h1 {
+   
+    text-align: center;
     font-family: anton;
     position: relative;
     z-index: 1;
-    max-width: 900px;
     width: 100%;
     margin: 0;
     font-size: clamp(3.5rem, 12vw, 8rem);
     letter-spacing: 2px;
-    text-align: center;
+    color: var(--preto);
 }
+
+/* AJUSTE DA IMAGEM DA SALSICHA */
 
 .produto[data-alimento="salsicha"] img {
-
     object-fit: contain;
-
 }
 
-/* 
-   SEÇÃO DA CAMPANHA
-*/
+/* SEÇÃO DA CAMPANHA */
 
 .campanha {
     position: relative;
     padding: 60px 7%;
     color: var(--branco);
-    background-color: #241012;
+    background-color: var(--fundo);
     border-top: 10px solid var(--vermelho);
 }
 
@@ -139,15 +131,18 @@ h3 {
     gap: 16px;
 }
 
-/* 
-   RODAPÉ
-*/
+/* RODAPÉ */
 
 footer {
+     background-image: url("../img/borda tcc.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
     padding: 25px 7%;
     color: var(--branco);
     background-color: var(--vermelho);
-    border-top: 5px solid #241012;
+    border-top: 5px solid var(--fundo);
 }
 
 footer p {
@@ -167,7 +162,21 @@ footer a {
 }
 
 footer a:hover {
-    color: var(--azul-escuro);
+    color: var(--preto);
+}
+
+/* CENTRALIZA AS DESCRIÇÕES E O BOTÃO VOLTAR */
+
+.conteudo-inicial p,
+.conteudo-alternativas p {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-voltar-alimento {
+    display: block;
+    margin: 25px auto 0;
 }
 
 /* ACESSIBILIDADE */
