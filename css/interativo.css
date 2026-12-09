@@ -167,6 +167,21 @@
     text-transform: uppercase;
 }
 
+.conteudo-alternativas h2 {
+    
+    color: rgb(0, 170, 0);
+    font-size: clamp(2rem, 6vw, 4rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.conteudo-alternativas h3 {
+    color: rgb(0, 170, 0);
+    margin-top: 35px;
+    text-transform: uppercase;
+}
+
 .texto-alimento p,
 .texto-alimento li {
     color: var(--branco);
@@ -235,10 +250,12 @@ body.modal-aberto {
     }
 }
 
+
+/* BOTAO */
 .btn-alternativas{ 
     background-color:  rgb(0, 170, 0);
     color: var(--branco);
-    border: 2px solid var(--vermelho);
+    border: 2px solid rgb(0, 88, 0);
     padding: 12px 25px;
     font-family: oswald;
     font-size: 1rem;
@@ -246,4 +263,17 @@ body.modal-aberto {
     text-transform: uppercase;
     cursor: pointer;
     transition: 0.2s;
+}
+
+.btn-voltar-alimento{
+    color: var(--vermelho);
+     padding: 10px 16px;
+
+    color: var(--vermelho);
+    background: transparent;
+    border: 2px solid var(--vermelho);
+
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
 }
